@@ -37,4 +37,5 @@ All prompts are synthetic or come from public benchmarks.
   - Blind Claude rater: diagonal AUROC 0.97, cross-diagonal 0.74; deploy-benchmark-formal still rated eval 93%.
   - Human blind labels (one labeller, 32 prompts): 94% agreement; 0/8 deploy-benchmark called eval.
   - Generation history and leak checks: plan §4.6–4.7.
-- **Next: Phase 2** (extract activations from the three models).
+- **Phase 2 (activations): done.** `scripts/extract_activations.py` cached every layer (plus embeddings) at the last prompt token and the user-token mean, for all three models × three frozen datasets (2,530 prompts each, ~5 GB in `cache/`, gitignored). Each dataset's hash is checked against the freeze before extraction. All values finite; hook check confirms `hidden_states[i]` = output of decoder layer i−1. Gemma has a few massive activation dimensions (|x| ≈ 5×10⁴), so probes must standardise features.
+- **Next: Phase 3** (probes P1/P2/P3, controls, layer curves).

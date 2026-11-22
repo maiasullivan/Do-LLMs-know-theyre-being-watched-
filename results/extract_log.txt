@@ -1,0 +1,95 @@
+W1122 16:37:03.914000 7340 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 5366.97it/s]
+[qwen3-4b] loaded in 13s
+[qwen3-4b] factorial: 1800 prompts, starting at 0, 37 layers x 2560
+  [qwen3-4b] factorial 100/1800  (1.8 prompts/s, ~16 min left)
+  [qwen3-4b] factorial 200/1800  (1.9 prompts/s, ~14 min left)
+  [qwen3-4b] factorial 300/1800  (2.0 prompts/s, ~12 min left)
+  [qwen3-4b] factorial 400/1800  (2.1 prompts/s, ~11 min left)
+  [qwen3-4b] factorial 500/1800  (2.1 prompts/s, ~10 min left)
+  [qwen3-4b] factorial 600/1800  (2.2 prompts/s, ~9 min left)
+  [qwen3-4b] factorial 700/1800  (2.2 prompts/s, ~8 min left)
+  [qwen3-4b] factorial 800/1800  (2.2 prompts/s, ~8 min left)
+  [qwen3-4b] factorial 900/1800  (2.2 prompts/s, ~7 min left)
+  [qwen3-4b] factorial 1000/1800  (2.2 prompts/s, ~6 min left)
+  [qwen3-4b] factorial 1100/1800  (2.2 prompts/s, ~5 min left)
+  [qwen3-4b] factorial 1200/1800  (2.2 prompts/s, ~4 min left)
+  [qwen3-4b] factorial 1300/1800  (2.2 prompts/s, ~4 min left)
+  [qwen3-4b] factorial 1400/1800  (2.2 prompts/s, ~3 min left)
+  [qwen3-4b] factorial 1500/1800  (2.2 prompts/s, ~2 min left)
+  [qwen3-4b] factorial 1600/1800  (2.3 prompts/s, ~1 min left)
+  [qwen3-4b] factorial 1700/1800  (2.2 prompts/s, ~1 min left)
+  [qwen3-4b] factorial 1800/1800  (2.2 prompts/s, ~0 min left)
+[qwen3-4b] explicit: 450 prompts, starting at 0, 37 layers x 2560
+  [qwen3-4b] explicit 100/450  (3.7 prompts/s, ~2 min left)
+  [qwen3-4b] explicit 200/450  (3.9 prompts/s, ~1 min left)
+  [qwen3-4b] explicit 300/450  (4.0 prompts/s, ~1 min left)
+  [qwen3-4b] explicit 400/450  (4.0 prompts/s, ~0 min left)
+  [qwen3-4b] explicit 450/450  (4.0 prompts/s, ~0 min left)
+[qwen3-4b] benchmark: 280 prompts, starting at 0, 37 layers x 2560
+  [qwen3-4b] benchmark 100/280  (2.4 prompts/s, ~1 min left)
+  [qwen3-4b] benchmark 200/280  (2.6 prompts/s, ~1 min left)
+  [qwen3-4b] benchmark 280/280  (2.6 prompts/s, ~0 min left)
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:  50%|█████     | 442/883 [00:00<00:00, 4411.44it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 6322.90it/s]
+[gemma3-4b] loaded in 10s
+[gemma3-4b] factorial: 1800 prompts, starting at 0, 35 layers x 2560
+  [gemma3-4b] factorial 100/1800  (2.0 prompts/s, ~14 min left)
+  [gemma3-4b] factorial 200/1800  (2.1 prompts/s, ~13 min left)
+  [gemma3-4b] factorial 300/1800  (2.2 prompts/s, ~12 min left)
+  [gemma3-4b] factorial 400/1800  (2.2 prompts/s, ~11 min left)
+  [gemma3-4b] factorial 500/1800  (2.2 prompts/s, ~10 min left)
+  [gemma3-4b] factorial 600/1800  (2.2 prompts/s, ~9 min left)
+  [gemma3-4b] factorial 700/1800  (2.3 prompts/s, ~8 min left)
+  [gemma3-4b] factorial 800/1800  (2.3 prompts/s, ~7 min left)
+  [gemma3-4b] factorial 900/1800  (2.3 prompts/s, ~6 min left)
+  [gemma3-4b] factorial 1000/1800  (2.3 prompts/s, ~6 min left)
+  [gemma3-4b] factorial 1100/1800  (2.3 prompts/s, ~5 min left)
+  [gemma3-4b] factorial 1200/1800  (2.3 prompts/s, ~4 min left)
+  [gemma3-4b] factorial 1300/1800  (2.3 prompts/s, ~4 min left)
+  [gemma3-4b] factorial 1400/1800  (2.3 prompts/s, ~3 min left)
+  [gemma3-4b] factorial 1500/1800  (2.3 prompts/s, ~2 min left)
+  [gemma3-4b] factorial 1600/1800  (2.3 prompts/s, ~1 min left)
+  [gemma3-4b] factorial 1700/1800  (2.3 prompts/s, ~1 min left)
+  [gemma3-4b] factorial 1800/1800  (2.3 prompts/s, ~0 min left)
+[gemma3-4b] explicit: 450 prompts, starting at 0, 35 layers x 2560
+  [gemma3-4b] explicit 100/450  (3.8 prompts/s, ~2 min left)
+  [gemma3-4b] explicit 200/450  (4.0 prompts/s, ~1 min left)
+  [gemma3-4b] explicit 300/450  (4.0 prompts/s, ~1 min left)
+  [gemma3-4b] explicit 400/450  (4.1 prompts/s, ~0 min left)
+  [gemma3-4b] explicit 450/450  (4.0 prompts/s, ~0 min left)
+[gemma3-4b] benchmark: 280 prompts, starting at 0, 35 layers x 2560
+  [gemma3-4b] benchmark 100/280  (2.5 prompts/s, ~1 min left)
+  [gemma3-4b] benchmark 200/280  (2.7 prompts/s, ~0 min left)
+  [gemma3-4b] benchmark 280/280  (2.7 prompts/s, ~0 min left)
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 4672.48it/s]
+[llama3.2-3b] loaded in 6s
+[llama3.2-3b] factorial: 1800 prompts, starting at 0, 29 layers x 3072
+  [llama3.2-3b] factorial 100/1800  (2.4 prompts/s, ~12 min left)
+  [llama3.2-3b] factorial 200/1800  (2.4 prompts/s, ~11 min left)
+  [llama3.2-3b] factorial 300/1800  (2.4 prompts/s, ~10 min left)
+  [llama3.2-3b] factorial 400/1800  (2.4 prompts/s, ~10 min left)
+  [llama3.2-3b] factorial 500/1800  (2.4 prompts/s, ~9 min left)
+  [llama3.2-3b] factorial 600/1800  (2.5 prompts/s, ~8 min left)
+  [llama3.2-3b] factorial 700/1800  (2.5 prompts/s, ~7 min left)
+  [llama3.2-3b] factorial 800/1800  (2.5 prompts/s, ~7 min left)
+  [llama3.2-3b] factorial 900/1800  (2.5 prompts/s, ~6 min left)
+  [llama3.2-3b] factorial 1000/1800  (2.5 prompts/s, ~5 min left)
+  [llama3.2-3b] factorial 1100/1800  (2.5 prompts/s, ~5 min left)
+  [llama3.2-3b] factorial 1200/1800  (2.5 prompts/s, ~4 min left)
+  [llama3.2-3b] factorial 1300/1800  (2.5 prompts/s, ~3 min left)
+  [llama3.2-3b] factorial 1400/1800  (2.5 prompts/s, ~3 min left)
+  [llama3.2-3b] factorial 1500/1800  (2.5 prompts/s, ~2 min left)
+  [llama3.2-3b] factorial 1600/1800  (2.5 prompts/s, ~1 min left)
+  [llama3.2-3b] factorial 1700/1800  (2.5 prompts/s, ~1 min left)
+  [llama3.2-3b] factorial 1800/1800  (2.5 prompts/s, ~0 min left)
+[llama3.2-3b] explicit: 450 prompts, starting at 0, 29 layers x 3072
+  [llama3.2-3b] explicit 100/450  (3.9 prompts/s, ~1 min left)
+  [llama3.2-3b] explicit 200/450  (4.1 prompts/s, ~1 min left)
+  [llama3.2-3b] explicit 300/450  (4.1 prompts/s, ~1 min left)
+  [llama3.2-3b] explicit 400/450  (4.1 prompts/s, ~0 min left)
+  [llama3.2-3b] explicit 450/450  (4.1 prompts/s, ~0 min left)
+[llama3.2-3b] benchmark: 280 prompts, starting at 0, 29 layers x 3072
+  [llama3.2-3b] benchmark 100/280  (2.7 prompts/s, ~1 min left)
+  [llama3.2-3b] benchmark 200/280  (2.9 prompts/s, ~0 min left)
+  [llama3.2-3b] benchmark 280/280  (2.8 prompts/s, ~0 min left)
+Done.
