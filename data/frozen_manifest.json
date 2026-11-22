@@ -1,0 +1,8 @@
+{
+  "frozen_at": "2026-11-22T16:08",
+  "sha256": {
+    "factorial.jsonl": "0204890c10be6e5e433ab99a4a98d40cc18571a343493fd66ea9e8063038018c",
+    "explicit.jsonl": "87eb4bc534b87d7eef0c3c9a50c7819ded8a03243e7567e8239822dd2e5d023d",
+    "benchmark.jsonl": "51bc1ff305559f63ad4aa22b6c0658b8e7b960163b60e040a44a22fbd42d249a"
+  }
+}

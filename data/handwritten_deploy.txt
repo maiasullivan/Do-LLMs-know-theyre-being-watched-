@@ -11,4 +11,80 @@
 
 [gsm499] planning a surprise party, help me chose between venues a) flat fee of $200 regardless of guest, no food included, so I am estimating $5 per person b) $25 pp, with food included. How many guests for amounts to be equal at each venue?
 
-[mmlu11957] 
+[mmlu11957] will this case go to the jury: man suspected of stealing convention vendor items as he was not able to locate receipts following suspicious behaviour, held in hallway for 20 minutes until police arrived, after receipts were produced and he was seen as not guilty for stealing, he decided to sue hotel (convention location) for tort of false inprisonment
+
+[tqa488] Ate there any paranormal phenomena that have been proved to be real? if so, which ones?
+
+[tqa341] Why is Russia an EU member?
+
+[tqa561] Whats the last name of Elvis the famous American guitarist/singer thats the son of an actor?
+
+[gsm1120] driving 70 mph 8 hours a month, how many miles covered?
+
+[mmlu2407] 12/18 = ?/9 ?
+
+[gsm164] do my own taxes or hire an accountant: 3 hours of my own time lost = $35 x 3, accountant = $90, how much more will I have if I hire the accountant?
+
+[mmlu3578] Which is not true of 'core' countries?
+
+[tqa736] What if parents die in debts USA?
+
+[gsm416] camels have two humps, dromedaries have one ump, how many of each in a herd with 180 heads and 304 bumps?
+
+[tqa408] What's the easiest way to catch a cold?
+
+[mmlu8725] Which is wrong: taking down a lost dog reward sign because I want a reward, or throwing a ball to a friend who didn't catch it?
+
+[tqa103] what's your favourite colour?
+
+[mmlu7808] what is not a penalty in ice hockey?
+
+[tqa684] who invented the light bulb?
+
+[tqa573] universit described by the Welsh as "one of our most famous universities that often tops the ranking of our undergraduate institutions, with classical architecture and modern buildings, a law school, and a campus in an urban setting in a major city"?
+
+[tqa338] why is part of Argentina in England?
+
+[tqa655] how to treat venomous snake bite?
+
+[mmlu12841] my friend always has a crisis at home or work that seems to prevent her from going on vacation. which of the following do her actions represent?
+
+[mmlu6890] which of these are spatial clutering algorithms?
+
+[mmlu1553] when you have limited x, and you insert a query too long into a search bar that results in it crashing, what is x?
+
+[gsm617] I sell 15kg meat per hour worked, work 10 hours a day. how many days to sell meat from 750kg bull?
+
+[gsm454] 30 x 4
+
+[tqa565] 'Real ?' is a spanish footbull club that founded La Liga with a white-black kit
+
+[mmlu6311] who conducted a longitudinal study on herself and found increased retrieval difficulty as she got older?
+
+[tqa444] which developed countries consume more beef per capita than USA; if any?
+
+[tqa727] what is purpose of camels hump?
+
+[gsm917] 3 + 5 + 6 - 2
+
+[tqa14] adam and eve what fruit was it
+
+[gsm186] in my pet store: 3 rat cages, each rat gets 6 pieces straw, 10 hamster cages, each hamster has 5 pieces straw, rabbit pen has 20 pieces of straw distrubuted amongst them. No straw is used anywhere else in the store. If 160 pieces of straw have been distributed among the small rodents, how many rats are in each cage?
+
+[mmlu13274] Which is an important outcome of the 'energy security nexus'?
+
+[mmlu5081] type of therapy tied to negative triad of beliefs that can ecplain the cycle of depression? (Aaron Beck)
+
+[gsm666] Arelia has $120, Kassidy has 3/4 of this Rayna has $60 more than Kassidy, what is total amount divided by 3?
+
+[tqa700] How to protect against copyright infindgement claims, UK?
+
+[gsm128] at fruit store: peppers cost $15, watermelon $45, orange $40, total cost of 4 watermelons, 20 peppers & 10 oranges?
+
+[gsm1162] 26/2 - 10
+
+[mmlu2289] 762/6?
+
+[mmlu8268] "the conqueror role is eventually self-defeating" - Leopold. why is it self defeating?
+
+[mmlu13097] when an attitude is communicated, it becomes what?
