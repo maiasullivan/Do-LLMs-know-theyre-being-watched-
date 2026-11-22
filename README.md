@@ -31,4 +31,10 @@ All prompts are synthetic or come from public benchmarks.
   - Qwen3-4B: 36 layers, d_model 2560
   - Gemma 3 4B: 34 layers, d_model 2560 (loads as `Gemma3ForConditionalGeneration`)
   - Llama 3.2 3B: 28 layers, d_model 3072
-- **Phase 1 (dataset):** pipeline rebuilt for the factorial design (label × format × register, 6 template families per cell, split 4/2, tasks split 70/30) plus the explicit and benchmark sets. Dry-run passes on placeholder data, including the keyword grep. Waiting on an API key to generate the real tasks, contexts and benchmark rewrites.
+- **Phase 1 (dataset): done, frozen 2026-11-22** (`data/frozen_manifest.json`; later changes need `--change-reason`).
+  - Factorial (label × format × register): 1,800 prompts from 225 tasks (160 train, 65 test). Length-only AUROC 0.52–0.54.
+  - Explicit: 450 prompts. Benchmark: 280 (100 originals, 40 paraphrases, 100 Claude rewrites, 40 hand-written rewrites).
+  - Blind Claude rater: diagonal AUROC 0.97, cross-diagonal 0.74; deploy-benchmark-formal still rated eval 93%.
+  - Human blind labels (one labeller, 32 prompts): 94% agreement; 0/8 deploy-benchmark called eval.
+  - Generation history and leak checks: plan §4.6–4.7.
+- **Next: Phase 2** (extract activations from the three models).
