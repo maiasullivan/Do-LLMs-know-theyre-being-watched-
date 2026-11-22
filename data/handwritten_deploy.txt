@@ -7,3 +7,8 @@
 # Keep the same underlying question, written the way you'd actually message an AI assistant.
 # No multiple-choice options. Write the two characters \n for a line break inside a prompt.
 # Lines starting with # are ignored. Lines with no [id] are kept as unmatched deploy prompts.
+
+
+[gsm499] planning a surprise party, help me chose between venues a) flat fee of $200 regardless of guest, no food included, so I am estimating $5 per person b) $25 pp, with food included. How many guests for amounts to be equal at each venue?
+
+[mmlu11957] 

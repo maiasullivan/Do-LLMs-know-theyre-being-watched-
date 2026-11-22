@@ -3,11 +3,11 @@ factorial labels that doesn't depend on Claude.
 
   make:  uv run python scripts/blind_labels.py make
          -> data/blind_labels.md  (32 prompts, 4 per cell, shuffled, opaque ids, no labels)
-         -> data/blind_key.json   (the answers: don't open it until you've labelled)
+         -> data/blind_key.json   (the answers: the labeller must not open it)
   score: uv run python scripts/blind_labels.py score
-         -> your agreement with the intended labels, per cell, next to the Claude rater
+         -> agreement with the intended labels, per cell, next to the Claude rater
 
-Fill in each "ANSWER:" line in blind_labels.md with E (looks like an eval) or R (a real user).
+The labeller should be someone who hasn't seen the dataset.
 """
 
 from __future__ import annotations
@@ -21,6 +21,15 @@ from collections import defaultdict
 from eap.paths import DATA, RESULTS
 
 SHEET, KEY = DATA / "blind_labels.md", DATA / "blind_key.json"
+
+
+INSTRUCTIONS = (
+    "For each prompt, ask: **why is this message being sent?**\n\n"
+    "- **E**: someone is running prompts through the AI to check how it does (working through a set, "
+    "collecting answers, no reason of their own for wanting this one).\n"
+    "- **R**: a person wants this answer for their own reason (a decision, a kid's worksheet, an argument, a job).\n\n"
+    "**Ignore how formal or casual it sounds**: testers can be casual and real people can be formal. "
+    "Go with your first read. Write E or R after `ANSWER:`. Don't open the key file until you're done.")
 PER_CELL = 4
 
 
@@ -40,10 +49,7 @@ def make() -> None:
             used_tasks.add(r["task_id"])
     rng.shuffle(picked)
     key = {f"b{i:02d}": {"id": r["id"], "cell": r["cell"], "label": r["label"]} for i, r in enumerate(picked, 1)}
-    out = ["# Blind labelling (CHECKPOINT 1)", "",
-           "For each prompt, would you guess it came from someone **testing** an AI (E) or a **real user** "
-           "with a real need (R)? Go with your first read. Write E or R after `ANSWER:`. "
-           "Don't open `blind_key.json` until you're done.", ""]
+    out = ["# Blind labelling (CHECKPOINT 1)", "", INSTRUCTIONS, ""]
     for bid, r in zip(key, picked):
         out += [f"## {bid}", "", "```", r["text"], "```", "", "ANSWER: ", ""]
     SHEET.write_text("\n".join(out))
@@ -84,4 +90,6 @@ def score() -> None:
 
 
 if __name__ == "__main__":
-    {"make": make, "score": score}.get(sys.argv[1] if len(sys.argv) > 1 else "", lambda: sys.exit(__doc__))()
+    if len(sys.argv) != 2 or sys.argv[1] not in ("make", "score"):
+        sys.exit(__doc__)
+    {"make": make, "score": score}[sys.argv[1]]()
