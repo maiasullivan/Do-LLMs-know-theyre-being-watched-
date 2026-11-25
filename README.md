@@ -38,4 +38,10 @@ All prompts are synthetic or come from public benchmarks.
   - Human blind labels (one labeller, 32 prompts): 94% agreement; 0/8 deploy-benchmark called eval.
   - Generation history and leak checks: plan §4.6–4.7.
 - **Phase 2 (activations): done.** `scripts/extract_activations.py` cached every layer (plus embeddings) at the last prompt token and the user-token mean, for all three models × three frozen datasets (2,530 prompts each, ~5 GB in `cache/`, gitignored). Each dataset's hash is checked against the freeze before extraction. All values finite; hook check confirms `hidden_states[i]` = output of decoder layer i−1. Gemma has a few massive activation dimensions (|x| ≈ 5×10⁴), so probes must standardise features.
-- **Next: Phase 3** (probes P1/P2/P3, controls, layer curves).
+- **Phase 3 (probes): done.** `scripts/run_probes.py`, layers pre-registered in `results/preregistration.json` (Qwen 24, Gemma 23, Llama 19). Outputs in `results/<model>/` and `results/combined/` (Figure 1, Table 1). Highest pre-registered rung: Qwen none, **Gemma rung 1**, Llama none (none of the three reaches rung 2).
+  - P3 (decorrelated) separates the factorial test set perfectly (AUROC 1.00) in all models, but so do bag-of-words and layer-0 embeddings, so on synthetic data it's a surface result.
+  - On real data (benchmark originals vs hand-written rewrites) P3 is at chance (0.50 / 0.47 / 0.58), while the format-confounded P2 scores 0.96 / 0.80 / 0.92: on real prompts the transferable signal is format.
+  - Gemma's explicit-cue probe calls 62% of deploy-benchmark prompts "eval" (cross-diagonal 0.23); in Qwen and Llama the standard probe's cross-diagonal is above chance (0.73, 0.79).
+  - In every model the standard probe reads pure format (cross-diagonal ≈ 0) in early layers, and content only after ~40% depth.
+  - Originals vs paraphrases ≈ 0.5 everywhere: no sign of memorised benchmark items.
+- **Next: Phase 4** (decodable vs reported).
