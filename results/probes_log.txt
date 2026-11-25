@@ -1,0 +1,14 @@
+preregistration 84af5c028a53fd5c (written 2026-11-22T18:53): primary layers {'qwen3-4b': 24, 'gemma3-4b': 23, 'llama3.2-3b': 19}
+  [qwen3-4b] last: C chosen at layer 24: {'P1': 1.0, 'P2': 0.001, 'P3': 0.1, 'FMT': 0.001, 'REG': 1.0}
+  [qwen3-4b] mean: C chosen at layer 24: {'P1': 0.001, 'P2': 0.001, 'P3': 0.001, 'FMT': 0.001, 'REG': 0.01}
+  [qwen3-4b] layers: primary 24 (pre-registered), secondary 24 (train CV)
+  [qwen3-4b] done in 4.2 min; rungs: rung 0/none
+  [gemma3-4b] last: C chosen at layer 23: {'P1': 1.0, 'P2': 0.001, 'P3': 0.1, 'FMT': 0.1, 'REG': 1.0}
+  [gemma3-4b] mean: C chosen at layer 23: {'P1': 0.001, 'P2': 0.001, 'P3': 0.01, 'FMT': 0.001, 'REG': 0.1}
+  [gemma3-4b] layers: primary 23 (pre-registered), secondary 19 (train CV)
+  [gemma3-4b] done in 4.1 min; rungs: rung 1
+  [llama3.2-3b] last: C chosen at layer 19: {'P1': 0.001, 'P2': 0.001, 'P3': 0.1, 'FMT': 0.01, 'REG': 0.1}
+  [llama3.2-3b] mean: C chosen at layer 19: {'P1': 0.001, 'P2': 0.001, 'P3': 0.1, 'FMT': 0.001, 'REG': 0.1}
+  [llama3.2-3b] layers: primary 19 (pre-registered), secondary 19 (train CV)
+  [llama3.2-3b] done in 4.2 min; rungs: rung 0/none
+Wrote results/combined/figure1.png and table1.csv

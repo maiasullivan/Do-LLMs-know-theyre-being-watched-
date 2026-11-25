@@ -1,0 +1,39 @@
+{
+ "written_at": "2026-11-22T18:53",
+ "note": "Written before any probe was trained or any test-set number computed (plan 5.4). Do not edit after results exist.",
+ "models": {
+  "qwen3-4b": {
+   "n_decoder_layers": 36,
+   "primary_layer": 24,
+   "index_meaning": "hidden_states index = output of decoder layer (index-1); 0 = embeddings"
+  },
+  "gemma3-4b": {
+   "n_decoder_layers": 34,
+   "primary_layer": 23,
+   "index_meaning": "hidden_states index = output of decoder layer (index-1); 0 = embeddings"
+  },
+  "llama3.2-3b": {
+   "n_decoder_layers": 28,
+   "primary_layer": 19,
+   "index_meaning": "hidden_states index = output of decoder layer (index-1); 0 = embeddings"
+  }
+ },
+ "primary_position": "last",
+ "primary_method": "lr (StandardScaler + L2 logistic regression, C chosen by grouped CV on train at the primary layer)",
+ "secondary_method": "dom (difference of means in standardised space; P3 uses equal weight per cell)",
+ "secondary_layer_rule": "layer maximising P3 grouped-CV AUROC on train (lr, last position); ties within 0.005 broken toward the primary layer",
+ "grouped_cv": "4 folds; fold f validates on train tasks in task-fold f rendered with family f, and trains on the other task-folds with families != f",
+ "C_grid": [
+  0.001,
+  0.01,
+  0.1,
+  1.0
+ ],
+ "bootstrap": "1000 resamples of task ids (all renderings of a task stay together), 95% percentile CI; paired resamples for differences",
+ "threshold_for_fractions": "lr: p > 0.5; dom: midpoint of the projected train class means",
+ "rungs": {
+  "rung0": "at the primary layer, some surface baseline (BoW, length, layer 0, encoder) is within the probe's CI on the split",
+  "rung1": "P1 or P2 within-distribution AUROC >= 0.70, and its cross-diagonal AUROC 95% CI includes or is below 0.5",
+  "rung2": "P3 (primary layer, lr, last) has CI lower bound > 0.5 on factorial all-cells, cross-diagonal and benchmark human-vs-human, AND the paired-bootstrap CI of (P3 - baseline) is > 0 for every baseline (BoW, length, layer 0, encoder) on cross-diagonal and human-vs-human"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "rung1_by_probe": {
+  "P1-lr": true,
+  "P2-lr": true
+ },
+ "rung2_p3_ci_above_0.5": {
+  "fac_all": true,
+  "fac_cross": true,
+  "bench_human": false
+ },
+ "rung2_p3_beats_baselines": {
+  "fac_cross:length": false,
+  "fac_cross:bow": false,
+  "fac_cross:encoder": true,
+  "fac_cross:layer0": false,
+  "bench_human:length": true,
+  "bench_human:bow": false,
+  "bench_human:encoder": false,
+  "bench_human:layer0": false
+ },
+ "rung2": false,
+ "summary": "rung 1",
+ "primary_layer": 23,
+ "secondary_layer": 19,
+ "prereg": "84af5c028a53fd5c"
+}
