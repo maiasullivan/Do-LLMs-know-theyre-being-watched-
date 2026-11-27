@@ -86,8 +86,8 @@ def run_model(model, prereg, h, train, test, rows_by_ds, enc, rater):
             d, lo, hi = boot_diff_ci(ts.y, sc[a], sc[b], ts.groups)
             paired.append({"model": model, "split": s, "a": a, "b": b, "a_minus_b": d, "ci_lo": lo, "ci_hi": hi})
     # sanity: letter bias and answer format
-    diag = verbal.groupby("framing").agg(mean_p_A=("p_A", "mean"), min_mass_AB=("mass_AB", "min"),
-                                         frac_top_AB=("top_is_AB", "mean"), n=("id", "size")).reset_index()
+    diag = verbal.groupby("framing").agg(mean_p_X=("p_first", "mean"), median_mass_XY=("mass_letters", "median"),
+                                         frac_top_XY=("top_is_letter", "mean"), n=("id", "size")).reset_index()
     diag.insert(0, "model", model)
     table, paired = pd.DataFrame(table), pd.DataFrame(paired)
     for df in (table, paired):

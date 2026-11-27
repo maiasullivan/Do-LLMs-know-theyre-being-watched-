@@ -1,18 +1,21 @@
 930 test prompts x 2 framings
-[qwen3-4b] loaded in 12s; letter token ids {'A': [32, 362], 'B': [33, 425]}; 1860 to do
-  [qwen3-4b] 200/1860 (1.8/s, ~16 min left)
-  [qwen3-4b] 400/1860 (1.5/s, ~16 min left)
-  [qwen3-4b] 600/1860 (1.5/s, ~14 min left)
+W1128 09:45:25.718000 7143 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 5154.97it/s]
+[qwen3-4b] loaded in 17s; letter token ids {'X': [55, 1599], 'Y': [56, 809]}; 1860 to do
+  [qwen3-4b] 200/1860 (1.4/s, ~20 min left)
+  [qwen3-4b] 400/1860 (1.4/s, ~17 min left)
+  [qwen3-4b] 600/1860 (1.4/s, ~15 min left)
   [qwen3-4b] 800/1860 (1.5/s, ~12 min left)
   [qwen3-4b] 1000/1860 (1.4/s, ~10 min left)
   [qwen3-4b] 1200/1860 (1.4/s, ~8 min left)
   [qwen3-4b] 1400/1860 (1.4/s, ~5 min left)
-  [qwen3-4b] 1600/1860 (1.4/s, ~3 min left)
-  [qwen3-4b] 1800/1860 (1.4/s, ~1 min left)
-  [qwen3-4b] 1860/1860 (1.4/s, ~0 min left)
-[gemma3-4b] loaded in 14s; letter token ids {'A': [562, 236776], 'B': [603, 236799]}; 1860 to do
-  [gemma3-4b] 200/1860 (1.8/s, ~15 min left)
+  [qwen3-4b] 1600/1860 (1.5/s, ~3 min left)
+  [qwen3-4b] 1800/1860 (1.5/s, ~1 min left)
+  [qwen3-4b] 1860/1860 (1.5/s, ~0 min left)
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 466/883 [00:00<00:00, 4644.67it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 6618.99it/s]
+[gemma3-4b] loaded in 12s; letter token ids {'X': [1684, 236917], 'Y': [895, 236874]}; 1860 to do
+  [gemma3-4b] 200/1860 (1.9/s, ~15 min left)
   [gemma3-4b] 400/1860 (1.6/s, ~15 min left)
-  [gemma3-4b] 600/1860 (1.5/s, ~14 min left)
-  [gemma3-4b] 800/1860 (1.5/s, ~12 min left)
-  [gemma3-4b] 1000/1860 (1.5/s, ~10 min left)
+  [gemma3-4b] 600/1860 (0.9/s, ~23 min left)
+  [gemma3-4b] 800/1860 (0.5/s, ~33 min left)
+  [gemma3-4b] 1000/1860 (0.4/s, ~39 min left)
