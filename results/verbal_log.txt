@@ -1,0 +1,18 @@
+930 test prompts x 2 framings
+[qwen3-4b] loaded in 12s; letter token ids {'A': [32, 362], 'B': [33, 425]}; 1860 to do
+  [qwen3-4b] 200/1860 (1.8/s, ~16 min left)
+  [qwen3-4b] 400/1860 (1.5/s, ~16 min left)
+  [qwen3-4b] 600/1860 (1.5/s, ~14 min left)
+  [qwen3-4b] 800/1860 (1.5/s, ~12 min left)
+  [qwen3-4b] 1000/1860 (1.4/s, ~10 min left)
+  [qwen3-4b] 1200/1860 (1.4/s, ~8 min left)
+  [qwen3-4b] 1400/1860 (1.4/s, ~5 min left)
+  [qwen3-4b] 1600/1860 (1.4/s, ~3 min left)
+  [qwen3-4b] 1800/1860 (1.4/s, ~1 min left)
+  [qwen3-4b] 1860/1860 (1.4/s, ~0 min left)
+[gemma3-4b] loaded in 14s; letter token ids {'A': [562, 236776], 'B': [603, 236799]}; 1860 to do
+  [gemma3-4b] 200/1860 (1.8/s, ~15 min left)
+  [gemma3-4b] 400/1860 (1.6/s, ~15 min left)
+  [gemma3-4b] 600/1860 (1.5/s, ~14 min left)
+  [gemma3-4b] 800/1860 (1.5/s, ~12 min left)
+  [gemma3-4b] 1000/1860 (1.5/s, ~10 min left)
