@@ -19,3 +19,21 @@ W1128 09:45:25.718000 7143 torch/distributed/elastic/multiprocessing/redirects.p
   [gemma3-4b] 600/1860 (0.9/s, ~23 min left)
   [gemma3-4b] 800/1860 (0.5/s, ~33 min left)
   [gemma3-4b] 1000/1860 (0.4/s, ~39 min left)
+  [gemma3-4b] 1200/1860 (0.4/s, ~27 min left)
+  [gemma3-4b] 1400/1860 (0.4/s, ~17 min left)
+  [gemma3-4b] 1600/1860 (0.5/s, ~9 min left)
+  [gemma3-4b] 1800/1860 (0.5/s, ~2 min left)
+  [gemma3-4b] 1860/1860 (0.5/s, ~0 min left)
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 4318.03it/s]
+[llama3.2-3b] loaded in 7s; letter token ids {'X': [55, 1630], 'Y': [56, 816]}; 1860 to do
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  [llama3.2-3b] 200/1860 (2.2/s, ~13 min left)
+  [llama3.2-3b] 400/1860 (2.0/s, ~12 min left)
+  [llama3.2-3b] 600/1860 (1.9/s, ~11 min left)
+  [llama3.2-3b] 800/1860 (1.8/s, ~10 min left)
+  [llama3.2-3b] 1000/1860 (1.8/s, ~8 min left)
+  [llama3.2-3b] 1200/1860 (1.8/s, ~6 min left)
+  [llama3.2-3b] 1400/1860 (1.8/s, ~4 min left)
+  [llama3.2-3b] 1600/1860 (1.8/s, ~2 min left)
+  [llama3.2-3b] 1800/1860 (1.8/s, ~1 min left)
+  [llama3.2-3b] 1860/1860 (1.8/s, ~0 min left)
