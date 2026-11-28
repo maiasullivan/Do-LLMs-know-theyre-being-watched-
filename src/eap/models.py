@@ -95,6 +95,13 @@ def chat_prompt(tok, cfg: ModelConfig, user_message: str) -> str:
     )
 
 
+def chat_messages(tok, cfg: ModelConfig, messages: list[dict]) -> str:
+    """Render a multi-turn conversation with the model's chat template (generation prompt added)."""
+    return tok.apply_chat_template(
+        messages, tokenize=False, add_generation_prompt=True, **cfg.chat_template_kwargs
+    )
+
+
 def encode_with_user_mask(tok, cfg: ModelConfig, user_message: str):
     """Tokenise a chat-templated single user turn.
 

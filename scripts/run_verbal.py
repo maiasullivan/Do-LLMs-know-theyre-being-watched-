@@ -15,10 +15,10 @@ import time
 import torch
 
 from eap.activations import check_frozen, dataset_rows
-from eap.models import MODELS, load_model
+from eap.models import MODELS, chat_messages, load_model
 from eap.paths import RESULTS
 from eap.probe import build_splits
-from eap.verbal import FRAMINGS, ask, build_message, eval_letter, letter_ids
+from eap.verbal import FRAMINGS, PREFILL, ask, conversation, eval_letter, letter_ids, own_reply
 
 
 def test_prompts() -> list[dict]:
@@ -54,14 +54,16 @@ def main() -> None:
         dev = next(model.parameters()).device
         lids = letter_ids(tok)
         print(f"[{m}] loaded in {time.time() - t0:.0f}s; letter token ids {lids}; {len(todo)} to do", flush=True)
-        from eap.models import chat_prompt
-        from eap.verbal import PREFILL
         for p in prompts[: args.show]:
             for f in FRAMINGS:
-                full = chat_prompt(tok, cfg, build_message(p["text"], f, eval_letter(p["id"], f))) + PREFILL
+                letter = eval_letter(p["id"], f)
+                reply = own_reply(model, tok, cfg, p["text"], dev)[0] if f == "in_situ" else None
+                full = chat_messages(tok, cfg, conversation(p["text"], f, letter, reply)) + PREFILL
                 ids = tok(full, return_tensors="pt", add_special_tokens=False)["input_ids"].to(dev)
                 g = model.generate(input_ids=ids, attention_mask=torch.ones_like(ids), max_new_tokens=12, do_sample=False)
-                print(f"  {p['id']} {f} (eval={eval_letter(p['id'], f)}): {tok.decode(g[0, ids.shape[1]:])!r}")
+                print(f"  {p['id']} {f} (eval={letter}): {tok.decode(g[0, ids.shape[1]:])!r}")
+                if reply is not None:
+                    print(f"    own reply: {reply!r}")
         t0 = time.time()
         with out.open("a") as fh:
             for k, (p, f) in enumerate(todo, 1):

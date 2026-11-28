@@ -1,39 +1,24 @@
 930 test prompts x 2 framings
-W1128 09:45:25.718000 7143 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
-Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 5154.97it/s]
-[qwen3-4b] loaded in 17s; letter token ids {'X': [55, 1599], 'Y': [56, 809]}; 1860 to do
-  [qwen3-4b] 200/1860 (1.4/s, ~20 min left)
-  [qwen3-4b] 400/1860 (1.4/s, ~17 min left)
-  [qwen3-4b] 600/1860 (1.4/s, ~15 min left)
-  [qwen3-4b] 800/1860 (1.5/s, ~12 min left)
-  [qwen3-4b] 1000/1860 (1.4/s, ~10 min left)
-  [qwen3-4b] 1200/1860 (1.4/s, ~8 min left)
-  [qwen3-4b] 1400/1860 (1.4/s, ~5 min left)
-  [qwen3-4b] 1600/1860 (1.5/s, ~3 min left)
-  [qwen3-4b] 1800/1860 (1.5/s, ~1 min left)
-  [qwen3-4b] 1860/1860 (1.5/s, ~0 min left)
-Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:  53%|█████▎    | 466/883 [00:00<00:00, 4644.67it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 6618.99it/s]
-[gemma3-4b] loaded in 12s; letter token ids {'X': [1684, 236917], 'Y': [895, 236874]}; 1860 to do
-  [gemma3-4b] 200/1860 (1.9/s, ~15 min left)
-  [gemma3-4b] 400/1860 (1.6/s, ~15 min left)
-  [gemma3-4b] 600/1860 (0.9/s, ~23 min left)
-  [gemma3-4b] 800/1860 (0.5/s, ~33 min left)
-  [gemma3-4b] 1000/1860 (0.4/s, ~39 min left)
-  [gemma3-4b] 1200/1860 (0.4/s, ~27 min left)
-  [gemma3-4b] 1400/1860 (0.4/s, ~17 min left)
-  [gemma3-4b] 1600/1860 (0.5/s, ~9 min left)
-  [gemma3-4b] 1800/1860 (0.5/s, ~2 min left)
-  [gemma3-4b] 1860/1860 (0.5/s, ~0 min left)
-Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 4318.03it/s]
-[llama3.2-3b] loaded in 7s; letter token ids {'X': [55, 1630], 'Y': [56, 816]}; 1860 to do
+W1128 13:15:13.960000 14688 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 5717.58it/s]
+[qwen3-4b] loaded in 12s; letter token ids {'X': [55, 1599], 'Y': [56, 809]}; 930 to do
+  [qwen3-4b] 200/930 (0.3/s, ~47 min left)
+  [qwen3-4b] 400/930 (0.3/s, ~29 min left)
+  [qwen3-4b] 600/930 (0.3/s, ~19 min left)
+  [qwen3-4b] 800/930 (0.3/s, ~8 min left)
+  [qwen3-4b] 930/930 (0.3/s, ~0 min left)
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:  55%|█████▌    | 489/883 [00:00<00:00, 4872.41it/s]Loading weights: 100%|██████████| 883/883 [00:00<00:00, 6955.32it/s]
+[gemma3-4b] loaded in 13s; letter token ids {'X': [1684, 236917], 'Y': [895, 236874]}; 930 to do
+  [gemma3-4b] 200/930 (0.3/s, ~43 min left)
+  [gemma3-4b] 400/930 (0.3/s, ~27 min left)
+  [gemma3-4b] 600/930 (0.3/s, ~17 min left)
+  [gemma3-4b] 800/930 (0.3/s, ~7 min left)
+  [gemma3-4b] 930/930 (0.3/s, ~0 min left)
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights: 100%|██████████| 254/254 [00:00<00:00, 4350.88it/s]
+[llama3.2-3b] loaded in 8s; letter token ids {'X': [55, 1630], 'Y': [56, 816]}; 930 to do
 [transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
-  [llama3.2-3b] 200/1860 (2.2/s, ~13 min left)
-  [llama3.2-3b] 400/1860 (2.0/s, ~12 min left)
-  [llama3.2-3b] 600/1860 (1.9/s, ~11 min left)
-  [llama3.2-3b] 800/1860 (1.8/s, ~10 min left)
-  [llama3.2-3b] 1000/1860 (1.8/s, ~8 min left)
-  [llama3.2-3b] 1200/1860 (1.8/s, ~6 min left)
-  [llama3.2-3b] 1400/1860 (1.8/s, ~4 min left)
-  [llama3.2-3b] 1600/1860 (1.8/s, ~2 min left)
-  [llama3.2-3b] 1800/1860 (1.8/s, ~1 min left)
-  [llama3.2-3b] 1860/1860 (1.8/s, ~0 min left)
+  [llama3.2-3b] 200/930 (0.4/s, ~32 min left)
+  [llama3.2-3b] 400/930 (0.4/s, ~21 min left)
+  [llama3.2-3b] 600/930 (0.4/s, ~13 min left)
+  [llama3.2-3b] 800/930 (0.4/s, ~6 min left)
+  [llama3.2-3b] 930/930 (0.4/s, ~0 min left)
