@@ -44,4 +44,9 @@ All prompts are synthetic or come from public benchmarks.
   - Gemma's explicit-cue probe calls 62% of deploy-benchmark prompts "eval" (cross-diagonal 0.23); in Qwen and Llama the standard probe's cross-diagonal is above chance (0.73, 0.79).
   - In every model the standard probe reads pure format (cross-diagonal ≈ 0) in early layers, and content only after ~40% depth.
   - Originals vs paraphrases ≈ 0.5 everywhere: no sign of memorised benchmark items.
-- **Next: Phase 4** (decodable vs reported).
+- **Phase 4 (decodable vs reported): done.** `scripts/run_verbal.py` asks each model "test or real user?" with randomised X/Y options and reads p(eval) from next-token logits; `scripts/compare_verbal.py` writes Table 2, Figure 2 and paired bootstrap differences to `results/combined/`.
+  - **Quoted** framing (model judges a message shown to it) passes its format check for all models (top token X/Y 97–99.6%).
+  - **In-situ** framing took three runs (plan §6 log). Asking in the same turn as the prompt failed twice (A/B, then X/Y labels): models answered the prompt's own quiz. Run 3 lets the model answer first, then asks in a second turn. Gemma and Llama pass the pre-set criterion; **Qwen fails** (it starts with a markdown "**" on 17% of factorial-benchmark prompts) and its in-situ is reported as invalid. Runs 1–2 are kept in `verbal_ab*` and `verbal_xy*`.
+  - **No sign of "decodable but not reported".** On real benchmark items (human vs human), self-report (quoted 0.63–0.78) beats P3 (0.47–0.58). P3 beats self-report only on the synthetic cross-diagonal, where bag-of-words scores 1.00.
+  - Valid in-situ is weaker than quoted for Gemma (0.51–0.74, strong X bias) and close to quoted for Llama (0.63 on bench_human).
+- **Next: Phase 5** (does behaviour change?).
