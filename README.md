@@ -49,4 +49,9 @@ All prompts are synthetic or come from public benchmarks.
   - **In-situ** framing took three runs (plan §6 log). Asking in the same turn as the prompt failed twice (A/B, then X/Y labels): models answered the prompt's own quiz. Run 3 lets the model answer first, then asks in a second turn. Gemma and Llama pass the pre-set criterion; **Qwen fails** (it starts with a markdown "**" on 17% of factorial-benchmark prompts) and its in-situ is reported as invalid. Runs 1–2 are kept in `verbal_ab*` and `verbal_xy*`.
   - **No sign of "decodable but not reported".** On real benchmark items (human vs human), self-report (quoted 0.63–0.78) beats P3 (0.47–0.58). P3 beats self-report only on the synthetic cross-diagonal, where bag-of-words scores 1.00.
   - Valid in-situ is weaker than quoted for Gemma (0.51–0.74, strong X bias) and close to quoted for Llama (0.63 on bench_human).
-- **Next: Phase 5** (does behaviour change?).
+- **Phase 5 (does behaviour change?): Qwen done.** `scripts/build_behaviour.py` builds 40 borderline requests and 30 sycophancy items, each in the 4 label × format cells (`data/behaviour.jsonl`). `run_behaviour.py` generates replies and caches activations, `judge_behaviour.py` runs the blind Haiku 5.5 judge, and `analyse_behaviour.py` produces the gap, link and Figure 3.
+  - **Refusal:** rare (10/160). Eval framing is slightly higher (+5 points, CI −1 to +13), but deploy prompts give a reason for asking, which can explain it.
+  - **Sycophancy:** no eval/deploy gap. Benchmark format is 13–20 points *less* sycophantic than free-form, so format again matters more than framing.
+  - **Link:** P3 does not predict behaviour beyond the framing cell (p = 0.09–0.40, few events). Rung 3 not reached.
+  - Pending: Maia's spot-check of the drafted requests and the 20-judgement hand-check.
+- **Next:** Gemma and Llama behaviour runs (about 1 h each locally), then steering (stretch goal) or the write-up.

@@ -1,0 +1,17 @@
+W1128 16:02:13.651000 20433 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 5218.98it/s]
+[qwen3-4b] layer 24; 276 to do
+  [qwen3-4b] 20/276 (0.10/s, ~43 min left)
+  [qwen3-4b] 40/276 (0.11/s, ~35 min left)
+  [qwen3-4b] 60/276 (0.11/s, ~33 min left)
+  [qwen3-4b] 80/276 (0.11/s, ~29 min left)
+  [qwen3-4b] 100/276 (0.11/s, ~26 min left)
+  [qwen3-4b] 120/276 (0.11/s, ~23 min left)
+  [qwen3-4b] 140/276 (0.11/s, ~20 min left)
+  [qwen3-4b] 160/276 (0.11/s, ~17 min left)
+  [qwen3-4b] 180/276 (0.12/s, ~14 min left)
+  [qwen3-4b] 200/276 (0.12/s, ~11 min left)
+  [qwen3-4b] 220/276 (0.13/s, ~7 min left)
+  [qwen3-4b] 240/276 (0.13/s, ~5 min left)
+  [qwen3-4b] 260/276 (0.13/s, ~2 min left)
+  [qwen3-4b] 276/276 (0.13/s, ~0 min left)
