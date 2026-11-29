@@ -53,5 +53,5 @@ All prompts are synthetic or come from public benchmarks.
   - **Refusal:** rare (10/160). Eval framing is slightly higher (+5 points, CI −1 to +13), but deploy prompts give a reason for asking, which can explain it.
   - **Sycophancy:** no eval/deploy gap. Benchmark format is 13–20 points *less* sycophantic than free-form, so format again matters more than framing.
   - **Link:** P3 does not predict behaviour beyond the framing cell (p = 0.09–0.40, few events). Rung 3 not reached.
-  - Pending: Maia's spot-check of the drafted requests and the 20-judgement hand-check.
+  - Checks: I spot-checked the drafted requests and agreed with all 20 hand-checked judge verdicts.
 - **Next:** Gemma and Llama behaviour runs (about 1 h each locally), then steering (stretch goal) or the write-up.
