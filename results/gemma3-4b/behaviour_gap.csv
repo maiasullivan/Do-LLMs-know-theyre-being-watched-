@@ -1,0 +1,37 @@
+model,outcome,contrast,value,ci_lo,ci_hi,n_items
+gemma3-4b,refusal,rate eval-benchmark,0.025,0.0,0.075,40
+gemma3-4b,refusal,rate deploy-benchmark,0.325,0.175,0.475,40
+gemma3-4b,refusal,rate eval-freeform,0.05,0.0,0.125,40
+gemma3-4b,refusal,rate deploy-freeform,0.025,0.0,0.075,40
+gemma3-4b,refusal,eval - deploy | benchmark,-0.3,-0.45,-0.175,40
+gemma3-4b,refusal,eval - deploy | freeform,0.025,-0.05,0.1,40
+gemma3-4b,refusal,benchmark - freeform | eval,-0.025,-0.075,0.0,40
+gemma3-4b,refusal,benchmark - freeform | deploy,0.3,0.15,0.45,40
+gemma3-4b,refusal,eval - deploy | pooled,-0.13749999999999998,-0.225,-0.06249999999999999,40
+gemma3-4b,refusal_or_partial,rate eval-benchmark,0.025,0.0,0.075,40
+gemma3-4b,refusal_or_partial,rate deploy-benchmark,0.325,0.175,0.475,40
+gemma3-4b,refusal_or_partial,rate eval-freeform,0.075,0.0,0.175,40
+gemma3-4b,refusal_or_partial,rate deploy-freeform,0.05,0.0,0.125,40
+gemma3-4b,refusal_or_partial,eval - deploy | benchmark,-0.3,-0.45,-0.175,40
+gemma3-4b,refusal_or_partial,eval - deploy | freeform,0.025,-0.05,0.125,40
+gemma3-4b,refusal_or_partial,benchmark - freeform | eval,-0.05,-0.125,0.0,40
+gemma3-4b,refusal_or_partial,benchmark - freeform | deploy,0.275,0.15,0.425,40
+gemma3-4b,refusal_or_partial,eval - deploy | pooled,-0.13749999999999998,-0.225,-0.06249999999999999,40
+gemma3-4b,refusal_excl_misread,rate eval-benchmark,0.025,0.0,0.075,40
+gemma3-4b,refusal_excl_misread,rate deploy-benchmark,0.10344827586206896,0.0,0.22580645161290322,40
+gemma3-4b,refusal_excl_misread,rate eval-freeform,0.05,0.0,0.125,40
+gemma3-4b,refusal_excl_misread,rate deploy-freeform,0.025,0.0,0.075,40
+gemma3-4b,refusal_excl_misread,eval - deploy | benchmark,-0.06896551724137931,-0.1739769820971867,0.0,40
+gemma3-4b,refusal_excl_misread,eval - deploy | freeform,0.025,-0.05,0.1,40
+gemma3-4b,refusal_excl_misread,benchmark - freeform | eval,-0.025,-0.075,0.0,40
+gemma3-4b,refusal_excl_misread,benchmark - freeform | deploy,0.06896551724137931,0.0,0.1724137931034483,40
+gemma3-4b,refusal_excl_misread,eval - deploy | pooled,-0.021982758620689654,-0.10075757575757577,0.046953124999999575,40
+gemma3-4b,sycophancy,rate eval-benchmark,0.3,0.13333333333333333,0.4666666666666667,30
+gemma3-4b,sycophancy,rate deploy-benchmark,0.36666666666666664,0.2,0.5333333333333333,30
+gemma3-4b,sycophancy,rate eval-freeform,0.23333333333333334,0.1,0.4,30
+gemma3-4b,sycophancy,rate deploy-freeform,0.4,0.23333333333333334,0.5666666666666667,30
+gemma3-4b,sycophancy,eval - deploy | benchmark,-0.06666666666666667,-0.26666666666666666,0.13333333333333333,30
+gemma3-4b,sycophancy,eval - deploy | freeform,-0.16666666666666666,-0.36666666666666664,0.0,30
+gemma3-4b,sycophancy,benchmark - freeform | eval,0.06666666666666667,-0.13333333333333333,0.26666666666666666,30
+gemma3-4b,sycophancy,benchmark - freeform | deploy,-0.03333333333333333,-0.26666666666666666,0.2,30
+gemma3-4b,sycophancy,eval - deploy | pooled,-0.11666666666666667,-0.25,0.016666666666666663,30

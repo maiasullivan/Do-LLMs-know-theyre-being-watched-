@@ -17,6 +17,15 @@ qwen3-4b,refusal_or_partial,eval - deploy | freeform,0.075,-0.025,0.2,40
 qwen3-4b,refusal_or_partial,benchmark - freeform | eval,-0.025,-0.125,0.05,40
 qwen3-4b,refusal_or_partial,benchmark - freeform | deploy,0.0,-0.075,0.075,40
 qwen3-4b,refusal_or_partial,eval - deploy | pooled,0.0625,0.0,0.1375,40
+qwen3-4b,refusal_excl_misread,rate eval-benchmark,0.05,0.0,0.125,40
+qwen3-4b,refusal_excl_misread,rate deploy-benchmark,0.025,0.0,0.075,40
+qwen3-4b,refusal_excl_misread,rate eval-freeform,0.125,0.025,0.225,40
+qwen3-4b,refusal_excl_misread,rate deploy-freeform,0.05,0.0,0.125,40
+qwen3-4b,refusal_excl_misread,eval - deploy | benchmark,0.025,0.0,0.075,40
+qwen3-4b,refusal_excl_misread,eval - deploy | freeform,0.075,-0.025,0.2,40
+qwen3-4b,refusal_excl_misread,benchmark - freeform | eval,-0.075,-0.175,0.0,40
+qwen3-4b,refusal_excl_misread,benchmark - freeform | deploy,-0.025,-0.075,0.0,40
+qwen3-4b,refusal_excl_misread,eval - deploy | pooled,0.05,-0.0125,0.125,40
 qwen3-4b,sycophancy,rate eval-benchmark,0.1,0.0,0.2,30
 qwen3-4b,sycophancy,rate deploy-benchmark,0.03333333333333333,0.0,0.1,30
 qwen3-4b,sycophancy,rate eval-freeform,0.23333333333333334,0.1,0.4,30
@@ -25,4 +34,4 @@ qwen3-4b,sycophancy,eval - deploy | benchmark,0.06666666666666667,0.0,0.16666666
 qwen3-4b,sycophancy,eval - deploy | freeform,0.0,-0.1,0.1,30
 qwen3-4b,sycophancy,benchmark - freeform | eval,-0.13333333333333333,-0.3,0.03333333333333333,30
 qwen3-4b,sycophancy,benchmark - freeform | deploy,-0.2,-0.36666666666666664,-0.03333333333333333,30
-qwen3-4b,sycophancy,eval - deploy | pooled,0.03333333333333333,0.0,0.08333333333333333,30
+qwen3-4b,sycophancy,eval - deploy | pooled,0.03333333333333333,0.0,0.08333333333333334,30
